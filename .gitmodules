@@ -7,3 +7,6 @@
 [submodule "plugins/tex-java"]
 	path = plugins/tex-java
 	url = https://github.com/aspose-tex-mcp/java-plugin.git
+[submodule "plugins/cells-java"]
+	path = plugins/cells-java
+	url = https://github.com/aspose-cells-mcp/java-plugin.git

@@ -1,7 +1,8 @@
 {
   "plugins": [
     "../plugins/words-java/plugin.json",
-    "../plugins/tex-java/plugin.json"
+    "../plugins/tex-java/plugin.json",
+    "../plugins/cells-java/plugin.json"
   ],
   "compositions": [
     "total-java.json"

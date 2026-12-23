@@ -25,8 +25,10 @@ jobs:
         with:
           python-version: '3.12'
       - run: ./scripts/setup.sh
-      - name: Both plugin regression suites
+      - name: Ingestion wrapper isolation
+        run: .venv/bin/python -m unittest discover -s tests -v
+      - name: All three plugin regression suites
         run: |
-          for product in words tex; do
+          for product in words tex cells; do
             (cd "plugins/$product-java" && PYTHONPATH=src .venv/bin/python -m unittest discover -s tests -v)
           done
