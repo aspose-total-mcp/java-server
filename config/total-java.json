@@ -3,7 +3,8 @@
   "language": "java",
   "members": [
     "aspose.words.java",
-    "aspose.tex.java"
+    "aspose.tex.java",
+    "aspose.cells.java"
   ],
   "owns_sources": false
 }
